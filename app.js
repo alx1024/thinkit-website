@@ -75,6 +75,7 @@ function applyLang(lang) {
       el.innerHTML = translations[lang][key];
     }
   });
+  initEmailLinks();
 }
 
 function initTheme() {
@@ -136,6 +137,20 @@ document.addEventListener("DOMContentLoaded", async () => {
   ]);
   initTheme();
   initLangSwitcher();
+  initEmailLinks();
   initYear();
   initCookieBanner();
 });
+
+function initEmailLinks() {
+  const user = "alexander.franiak";
+  const domain = "thinkit.at";
+  const address = `${user}@${domain}`;
+
+  document.querySelectorAll(".email-link").forEach((el) => {
+    el.setAttribute("href", `mailto:${address}`);
+    if (el.classList.contains("email-text")) {
+      el.textContent = address;
+    }
+  });
+}
