@@ -94,13 +94,13 @@ function initTheme() {
 function initLangSwitcher() {
   const savedLang = localStorage.getItem("lang") || "en";
   applyLang(savedLang);
-  const langSwitcher = document.querySelector(".lang-switcher");
-  if (langSwitcher) {
-    langSwitcher.addEventListener("click", () => {
+
+  document.addEventListener("click", (e) => {
+    if (e.target.closest(".lang-switcher")) {
       const current = localStorage.getItem("lang") || "en";
       applyLang(current === "en" ? "de" : "en");
-    });
-  }
+    }
+  });
 }
 
 function initYear() {
