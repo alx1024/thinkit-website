@@ -143,7 +143,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 });
 
 function initEmailLinks() {
-  const user = "alexander.franiak";
+  const user = "contact";
   const domain = "thinkit.at";
   const address = `${user}@${domain}`;
 
