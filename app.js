@@ -37,7 +37,7 @@ const translations = {
     hero_title: "Optimale IT-Lösungen<br>für Ihr Unternehmen",
     hero_desc: "Pragmatische, lösungsorientierte IT-Beratung und Full-Stack-Softwareentwicklung mit optimalen Ergebnissen für Ihre Projekte – aus Wien, Österreich.",
     hero_cta: "Kontakt aufnehmen",
-    services_title: "Unsere Leistungen",
+    services_title: "Leistungen",
     s1_tag: "Strategie", s1_title: "Business-Analyse",
     s1_desc: "Analyse Ihrer geschäftlichen Anforderungen, Erstellung einer Roadmap und Kickstart für das Projekt zur Erreichung Ihrer Ziele.",
     s2_tag: "Architektur", s2_title: "Solution Design",
