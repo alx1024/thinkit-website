@@ -6,7 +6,7 @@ const translations = {
     hero_title: "Optimal IT Solutions<br>for Your Business",
     hero_desc: "Pragmatic, solution-oriented technology consulting and full-stack software engineering with optimal results for your projects – based in Vienna, Austria.",
     hero_cta: "Get in Touch",
-    services_title: "Our Services",
+    services_title: "Services",
     s1_tag: "Strategy", s1_title: "Business Analysis",
     s1_desc: "Analyzing your business needs, creating a roadmap and kickstarting the project that reaches the identified goals.",
     s2_tag: "Architecture", s2_title: "Solution Design",
